@@ -45,4 +45,6 @@ return [
         'users/{id}/avatars',
         'documents',
     ],
+
+    'max_image_pixels'=> 5000000,
 ];
